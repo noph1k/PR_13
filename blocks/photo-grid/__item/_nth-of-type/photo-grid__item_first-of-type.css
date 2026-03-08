@@ -1,0 +1,4 @@
+.photo-grid__item:first-of-type {
+    grid-row-start: 1;
+    grid-row-end: 4;
+}
